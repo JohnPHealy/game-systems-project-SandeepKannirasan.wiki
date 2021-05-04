@@ -126,8 +126,8 @@ Corona Virus 3D Model<br>
 https://free3d.com/3d-model/corona-virus-194438.html<br>
 
 
-
-<a href="https://ibb.co/mGt71JD"><img src="https://i.ibb.co/zrbwjsn/Artboard-1-copy.png" alt="Artboard-1-copy" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload image to get url</a><br />
+## GAME COMPLETED SCREEN
+<a href="https://ibb.co/mGt71JD"><img src="https://i.ibb.co/zrbwjsn/Artboard-1-copy.png" alt="Artboard-1-copy" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
 
 
 # Initial Concept Sketches<br>
