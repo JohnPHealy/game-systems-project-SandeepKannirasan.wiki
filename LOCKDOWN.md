@@ -137,3 +137,19 @@ https://free3d.com/3d-model/corona-virus-194438.html<br>
 
 # Prototype<br>
 <a href="https://ibb.co/Tcb01yj"><img src="https://i.ibb.co/1ZdXMcy/Mask-Group-17.png" alt="Mask-Group-17" border="0"></a>
+
+## User feedback and Bugfixes
+
+1 In city-1 the mask-less figures seem to appear out of
+shadow, lighting could be improved perhaps - Fixed <br>
+2 In city-2, sing the mouse for shooting abruptly changes
+field of view at times and hence the direction of run - Fixed<br>
+3 VACCINE light adjustment, currently visible bu
+ not too well. - fixed <br>
+4 I think the sound is quite loud, and I'm not sure which action
+is making what sound -  Fixed<br>
+5 Also, the entire point of the pedestrians isn't clear to me.
+If I crash into them, do I lose health? - (Increased
+Health bar text size)<br>
+6 I see the mission timer and where I need
+to go, but the pedestrians are moving way too fast- Fixed<br>
